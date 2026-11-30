@@ -2,10 +2,10 @@
 
 ## Структура проекта
 
-- /src/headers/semaphore.h - Реализация считающей и бинарной семафор
-- /src/headers/rwlock.h - Реализация RWLock с приоритетами читателей,
+- [/src/headers/semaphore.h](/src/headers/semaphore.h) - Реализация считающей и бинарной семафор
+- [/src/headers/rwlock.h](/src/headers/rwlock.h) - Реализация RWLock с приоритетами читателей,
   писателей и справедливым распределением
-- /src/main.cpp - Бенчмарки (Сравнение производительности семафор и RWLock
+- [/src/main.cpp](/src/main.cpp) - Бенчмарки (Сравнение производительности семафор и RWLock
   со стандартными `std::..._semaphore` и `std::shared_mutex`)
 
 ## Некоторые технические детали
