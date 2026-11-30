@@ -81,7 +81,7 @@ class RWLock<RWLockPriority::Write>
 
 public:
   RWLock()
-    : m_active_readers(0), m_active_writers(0) { };
+    : m_active_readers(0) { };
 
 private:
   uint32_t m_active_readers;
@@ -132,10 +132,6 @@ template<>
 class RWLock<RWLockPriority::Fair>
   : public IRWLock<RWLock<RWLockPriority::Fair>> {
   friend class IRWLock<RWLock<RWLockPriority::Fair>>;
-
-public:
-  RWLock()
-    : m_active_readers(0) { };
 
 private:
   uint32_t m_active_readers;
