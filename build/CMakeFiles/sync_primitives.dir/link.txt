@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/sync_primitives.dir/link.d CMakeFiles/sync_primitives.dir/src/main.cpp.o -o sync_primitives

@@ -1,0 +1,3 @@
+/mnt/ed25d1bf-b90a-82b5-ad2e-4d27c3cadbe6/Projects/HLE-RWLock/build/CMakeFiles/sync_primitives.dir
+/mnt/ed25d1bf-b90a-82b5-ad2e-4d27c3cadbe6/Projects/HLE-RWLock/build/CMakeFiles/edit_cache.dir
+/mnt/ed25d1bf-b90a-82b5-ad2e-4d27c3cadbe6/Projects/HLE-RWLock/build/CMakeFiles/rebuild_cache.dir
