@@ -17,6 +17,12 @@ public:
   explicit Semaphore(uint32_t max_workers)
     : m_workers(max_workers) { }
 
+  Semaphore(const Semaphore&) = delete;
+  Semaphore& operator=(const Semaphore&) = delete;
+
+  Semaphore(Semaphore&&) = delete;
+  Semaphore& operator=(Semaphore&&) = delete;
+
   void Acquire() {
     std::unique_lock lock(m_mutex);
     m_not_zero.wait(lock, [this] {

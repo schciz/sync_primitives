@@ -24,6 +24,16 @@ public:
   void ReleaseShared() {
     static_cast<Derived *>(this)->ReleaseSharedImpl();
   }
+
+protected:
+  IRWLock() = default;
+  ~IRWLock() = default;
+
+  IRWLock(const IRWLock<Derived>&) = delete;
+  IRWLock<Derived>& operator=(const IRWLock<Derived>&) = delete;
+
+  IRWLock(IRWLock<Derived>&&) = delete;
+  IRWLock<Derived>& operator=(IRWLock<Derived>&&) = delete;
 };
 
 template<RWLockPriority priority>
